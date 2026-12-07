@@ -125,7 +125,7 @@ ITEM_LIST = list(ITEM_PRICES)  # индексы для callback_data (там л�
 UPGRADE_TARGETS = [n for _, _, items in CASES.values() for n, _, _ in items]  # во что можно апгрейдить
 
 # ---------------- База данных ----------------
-db = db = sqlite3.connect("bot.db", check_same_thread=False)("bot.db", check_same_thread=False)
+db = sqlite3.connect("bot.db", check_same_thread=False)("bot.db", check_same_thread=False)
 db.row_factory = sqlite3.Row
 db.executescript(
     """
