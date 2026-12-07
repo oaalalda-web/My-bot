@@ -38,9 +38,9 @@ TOPUP_AMOUNTS = [100, 150, 200]  # готовые суммы пополнени�
 TOPUP_MAX = 100_000                   # лимит Mechagram на один счёт
 OWNER_ID = 1780293850                 # ID владельца бота в Mechagram (@Storageworkaem)
 CURRENCY = "⭐"
-START_BALANCE = 500
-DAILY_BONUS = 100
-REF_BONUS = 150
+START_BALANCE = 0
+DAILY_BONUS = 10
+REF_BONUS = 15
 CASES = {  # ключ: (название, цена, [(предмет, цена продажи, вес шанса)]). Порядок = порядок кнопок.
     # Шансы и цены как в RubUp. Сумма весов в каждом кейсе 100, поэтому вес = шанс в процентах.
     "start": ("📦 Стартовый ящик", 10, [
